@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Access Confirmation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card" role="region" aria-label="Access pre-check information">
+      <div class="lock-badge" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M7 10V8a5 5 0 1 1 10 0v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="4" y="10" width="16" height="10" rx="2" stroke="currentColor" stroke-width="2"/>
+          <circle cx="12" cy="15" r="2" fill="currentColor"/>
+        </svg>
+      </div>
+      <h1 class="title">Hello,</h1>
+      <div class="message">
+        <p>
+          To improve the quality of our services and ensure a better user experience, access to our platform requires a quick preliminary step.
+        </p>
+        <p>
+          Before browsing our website, you will be redirected to a trusted partner site where you will need to complete certain conditions.
+        </p>
+        <p class="secure">🔒 Please note that this process is completely safe and secure.</p>
+        <p>
+          Once the step is completed, you will have full access to our services.
+        </p>
+        <p>
+          If you do not click Next within two minutes, you will automatically be redirected to the conditions page to finalize your access.
+        </p>
+        <p>
+          Thank you for your trust and understanding.<br/>
+          Best regards
+        </p>
+      </div>
+
+      <div class="actions">
+        <a id="nextBtn" class="btn primary" href="https://lockverify.org/cl/i/o4xd6d" role="button" aria-label="Proceed to partner site">Next</a>
+        <div class="subtext" id="countdownText" aria-live="polite">
+          Auto-redirect in <span id="countdown">02:00</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Your connection is protected and verified.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
